@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch Pablo Y Samuel - Master</title>
+    <link rel="stylesheet" href="web/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="logo" style="font-weight: 800; color: var(--accent-color)">Pedro Sanchez</div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#batch">Batch Course</a></li>
+                <li><a href="#mantenimiento">Mantenimiento</a></li>
+                <li><a href="#roles">Equipo</a></li>
+                <li><a href="#extras">Extras</a></li>
+                <li><a href="#evaluacion">Evaluación</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <div class="container">
+            <h1 class="hero-title">Batch Pablo Y Samuel</h1>
+            <p style="font-size: 1.5rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem;">
+                Domina los fundamentos de los sistemas operativos y la automatización mediante Batch Scripting.
+            </p>
+            <a href="#batch" class="btn btn-primary">Empezar Curso</a>
+        </div>
+    </header>
+
+    <section id="historia">
+        <div class="container">
+            <h2 class="section-title">Historia de los Sistemas Operativos</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Era de los Tubos de Vacío (1945-1955)</h3>
+                    <p>No existían los SO. Los programadores trabajaban directamente con el hardware usando tarjetas
+                        perforadas.</p>
+                </div>
+                <div class="card">
+                    <h3>Sistemas de Procesamiento por Lotes (1955-1965)</h3>
+                    <p>Aparece el concepto de "Job Control Language". El primer sistema operativo real se considera el
+                        GM-NAA I/O.</p>
+                </div>
+                <div class="card">
+                    <h3>Multiprogramación y Tiempo Compartido (1965-1980)</h3>
+                    <p>Nace UNIX. Los sistemas pueden ejecutar varias tareas a la vez, optimizando el tiempo de CPU.</p>
+                </div>
+                <div class="card">
+                    <h3>La Revolución Personal (1980-Presente)</h3>
+                    <p>MS-DOS, Windows y Macintosh llevan el poder de los SO a los hogares con interfaces gráficas
+                        (GUI).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="batch" style="background: rgba(255,255,255,0.02)">
+        <div class="container">
+            <h2 class="section-title">Mini-curso: Fundamentos Batch</h2>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+                <div>
+                    <h3>¿Qué es un archivo .BAT?</h3>
+                    <p>Es un archivo de procesamiento por lotes que contiene una serie de comandos ejecutados en orden
+                        por el intérprete de Windows (cmd.exe).</p>
+                    <br>
+                    <h3>Sintaxis Básica</h3>
+                    <ul style="padding-left: 1.5rem; color: var(--text-secondary)">
+                        <li><strong>@echo off:</strong> Oculta los comandos ejecutados.</li>
+                        <li><strong>echo [mensaje]:</strong> Muestra texto en pantalla.</li>
+                        <li><strong>set /p var="...":</strong> Pide entrada al usuario.</li>
+                        <li><strong>pause:</strong> Detiene la ejecución.</li>
+                        <li><strong>if / goto:</strong> Control de flujo.</li>
+                    </ul>
+                </div>
+                <div
+                    style="background: #000; padding: 1.5rem; border-radius: 0.5rem; border: 1px solid var(--accent-color)">
+                    <code style="color: #0f0; font-family: monospace;">
+                        @echo off<br>
+                        title Mi Primer Script<br>
+                        echo Hola Usuario!<br>
+                        set /p nombre="Como te llamas? "<br>
+                        echo Un gusto verte, %nombre%<br>
+                        pause
+                    </code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mantenimiento">
+        <div class="container">
+            <h2 class="section-title">Mantenimiento de PC Guiado</h2>
+            <p style="margin-bottom: 2rem;">Aprende a construir tu propia herramienta de limpieza y reparación.</p>
+            <div class="card-grid">
+                <div class="card maintenance-card">
+                    <details>
+                        <summary>
+                            <div class="summary-header">
+                                <i class="fas fa-microchip main-icon"></i>
+                                <div class="title-group">
+                                    <h3>Scanner SFC</h3>
+                                    <span class="subtitle">Integridad del Sistema</span>
+                                </div>
+                                <i class="fas fa-chevron-down toggle-icon"></i>
+                            </div>
+                        </summary>
+                        <div class="details-content">
+                            <p>Utiliza la herramienta <code>System File Checker (SFC)</code> para escanear y reparar
+                                archivos de Windows dañados o ausentes. Es el primer paso esencial para diagnosticar
+                                inestabilidad en el sistema.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Repara DLLs corruptas</li>
+                                <li><i class="fas fa-check"></i> Restaura servicios vitales</li>
+                                <li><i class="fas fa-check"></i> Optimiza el arranque</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+                <div class="card maintenance-card">
+                    <details>
+                        <summary>
+                            <div class="summary-header">
+                                <i class="fas fa-network-wired main-icon"></i>
+                                <div class="title-group">
+                                    <h3>Netstat Pro</h3>
+                                    <span class="subtitle">Monitor de Red</span>
+                                </div>
+                                <i class="fas fa-chevron-down toggle-icon"></i>
+                            </div>
+                        </summary>
+                        <div class="details-content">
+                            <p>Inspecciona todas las conexiones de red activas en tiempo real. Crucial para detectar
+                                procesos sospechosos que intentan comunicarse con servidores externos sin permiso.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Escaneo de IPs activas</li>
+                                <li><i class="fas fa-check"></i> Identificación de PIDs</li>
+                                <li><i class="fas fa-check"></i> Seguridad proactiva</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+                <div class="card maintenance-card">
+                    <details>
+                        <summary>
+                            <div class="summary-header">
+                                <i class="fas fa-tools main-icon"></i>
+                                <div class="title-group">
+                                    <h3>Módulo DISM</h3>
+                                    <span class="subtitle">Reparación Avanzada</span>
+                                </div>
+                                <i class="fas fa-chevron-down toggle-icon"></i>
+                            </div>
+                        </summary>
+                        <div class="details-content">
+                            <p>Herramienta potente de nivel de ingeniería que repara la imagen base de Windows desde los
+                                servidores oficiales de Microsoft. Soluciona fallos que SFC no puede alcanzar.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Limpieza de componentes</li>
+                                <li><i class="fas fa-check"></i> RestoreHealth Engine</li>
+                                <li><i class="fas fa-check"></i> Verificación profunda</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <h3 style="margin-bottom: 1.5rem;">Descarga la Suite Completa</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">Contiene todos los módulos explicados
+                    arriba listos para usar.</p>
+                <a href="MantenimientoV.2.zip" download class="btn btn-primary"
+                    style="background: var(--success); color: white;">
+                    <i class="fas fa-download"></i> Descargar MantenimientoV2.zip
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="roles">
+        <div class="container">
+            <h2 class="section-title">Equipo y Roles</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Arquitectura Web</h3>
+                    <p><strong>Responsable:</strong> Pablo</p>
+                    <p>Diseño de la interfaz moderna, estructura HTML y estilos CSS interactivos.</p>
+                </div>
+                <div class="card">
+                    <h3>Desarrollo Batch</h3>
+                    <p><strong>Responsables:</strong> Pablo & Samuel</p>
+                    <p>Implementación de la suite modular (Scanner, Netstat, DISM) y lógica de scripts.</p>
+                </div>
+                <div class="card">
+                    <h3>Documentación</h3>
+                    <p><strong>Responsables:</strong> Pablo & Samuel</p>
+                    <p>Redacción de contenidos históricos, mini-curso Batch y guías de mantenimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="extras" style="background: rgba(255,255,255,0.02)">
+        <div class="container">
+            <h2 class="section-title">Extras Pro</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Convertir BAT a EXE</h3>
+                    <p>Usa "Bat To Exe Converter" para proteger tu código y añadir iconos. Pasos:</p>
+                    <ol style="padding-left: 1rem; color: var(--text-secondary); margin-top: 1rem;">
+                        <li>Abre el programa.</li>
+                        <li>Selecciona tu archivo .bat.</li>
+                        <li>Añade un icono (.ico).</li>
+                        <li>Click en "Compile".</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <h3>¿Qué es DISM?</h3>
+                    <p>Deployment Image Servicing and Management. Es el nivel superior a SFC. Se encarga de la salud de
+                        la "base" de Windows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="evaluacion">
+        <div class="container">
+            <h2 class="section-title">Pon a prueba tus conocimientos</h2>
+            <div class="quiz-container" id="quiz">
+                <div id="question-area">
+                    <p class="question">¿Listo para empezar el Quiz?</p>
+                    <button class="btn btn-primary" onclick="startQuiz()">Comenzar Evaluación</button>
+                </div>
+            </div>
+
+            <div id="diploma-container" style="display:none; text-align: center;">
+                <div id="diploma">
+                    <div class="watermark">CERTIFICADO</div>
+                    <p style="font-size: 1.2rem; text-transform: uppercase; letter-spacing: 5px;">Certificado de
+                        Excelencia</p>
+                    <p>Se otorga a:</p>
+                    <div class="name" id="user-name-diploma">ESTUDIANTE PRO</div>
+                    <p>Por completar exitosamente el curso de</p>
+                    <h2>FUNDAMENTOS DE SISTEMAS OPERATIVOS Y BATCH</h2>
+                    <p style="margin-top: 2rem;">Fecha: <span id="current-date"></span></p>
+                    <div style="font-family: 'Dancing Script', cursive; font-size: 1.5rem; margin-top: 3rem;">Sello
+                        Digital SysCore</div>
+                </div>
+                <button class="btn btn-primary" onclick="window.print()" style="margin-top: 2rem;">Imprimir
+                    Diploma</button>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        style="padding: 4rem 0; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; color: var(--text-secondary)">
+        <div class="container">
+            <p>&copy; 2026 Proyecto Sistemas Operativos. Diseñado para Excelencia Académica.</p>
+        </div>
+    </footer>
+
+    <script src="web/script.js"></script>
+</body>
+
+</html>
